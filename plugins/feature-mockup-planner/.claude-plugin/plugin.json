@@ -1,0 +1,7 @@
+{
+  "name": "feature-mockup-planner",
+  "description": "Generate interactive HTML mockups and phased project plans from feature specs, PRDs, or requirements documents. Creates developer-ready handoff artifacts with responsive design, realistic mock data, and implementation details.",
+  "author": {
+    "name": "Raymond De Castro"
+  }
+}
